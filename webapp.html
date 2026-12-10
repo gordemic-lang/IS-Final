@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cookie Clicker | Michelle Gordet</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background-color: #faf3e8;
+      color: #39261d;
+      font: 1rem/1.65 system-ui, sans-serif;
+    }
+
+    main {
+      width: min(100% - 2rem, 36rem);
+      margin: 2rem auto;
+    }
+
+    a {
+      color: #803a26;
+    }
+
+    .game {
+      margin-top: 1rem;
+      padding: clamp(1.25rem, 5vw, 2.5rem);
+      border: 1px solid #e7d7c6;
+      border-radius: 0.75rem;
+      background-color: #fffaf3;
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0;
+      color: #803a26;
+      font: bold clamp(2.5rem, 8vw, 4rem)/1.1 Georgia, serif;
+    }
+
+    .cookie {
+      display: block;
+      width: clamp(8rem, 45vw, 12rem);
+      aspect-ratio: 1;
+      margin: 1.5rem auto;
+      border: 5px solid #803a26;
+      border-radius: 50%;
+      background:
+        radial-gradient(circle at 27% 30%, #39261d 0 5%, transparent 6%),
+        radial-gradient(circle at 65% 23%, #39261d 0 5%, transparent 6%),
+        radial-gradient(circle at 49% 51%, #39261d 0 6%, transparent 7%),
+        radial-gradient(circle at 74% 65%, #39261d 0 5%, transparent 6%),
+        radial-gradient(circle at 32% 73%, #39261d 0 5%, transparent 6%),
+        #d99a57;
+      box-shadow: 0 5px 0 #6d4434;
+      cursor: pointer;
+    }
+
+    .cookie:active {
+      transform: translateY(4px);
+      box-shadow: 0 1px 0 #6d4434;
+    }
+
+    progress {
+      width: min(100%, 16rem);
+      accent-color: #803a26;
+    }
+
+    #reset {
+      padding: 0.55rem 1rem;
+      border: 1px solid #803a26;
+      border-radius: 0.4rem;
+      background-color: #803a26;
+      color: #fffaf3;
+      font: inherit;
+      cursor: pointer;
+    }
+
+    :focus-visible {
+      outline: 3px solid #803a26;
+      outline-offset: 4px;
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <a href="Index.html">Back to the baking page</a>
+
+    <section class="game" aria-labelledby="game-title">
+      <h1 id="game-title">Cookie Clicker</h1>
+      <p>Click the cookie to fill a tray of 12.</p>
+
+      <button
+        id="cookie"
+        class="cookie"
+        type="button"
+        aria-label="Add one cookie">
+      </button>
+
+      <progress
+        id="tray"
+        value="0"
+        max="12"
+        aria-label="Cookies on the tray">
+      </progress>
+
+      <p id="score" role="status">0 of 12 cookies on the tray</p>
+      <button id="reset" type="button">Start a new batch</button>
+    </section>
+  </main>
+
+  <script>
+    const traySize = 12;
+    const cookieButton = document.querySelector("#cookie");
+    const resetButton = document.querySelector("#reset");
+    const tray = document.querySelector("#tray");
+    const score = document.querySelector("#score");
+
+    let cookies = 0;
+
+    function updateTray() {
+      tray.value = cookies;
+
+      if (cookies === traySize) {
+        score.textContent = "Tray full! You made 12 chocolate chip cookies.";
+      } else {
+        score.textContent = `${cookies} of ${traySize} cookies on the tray`;
+      }
+    }
+
+    cookieButton.addEventListener("click", () => {
+      if (cookies < traySize) {
+        cookies += 1;
+        updateTray();
+      }
+    });
+
+    resetButton.addEventListener("click", () => {
+      cookies = 0;
+      updateTray();
+      cookieButton.focus();
+    });
+  </script>
+</body>
+</html>

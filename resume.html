@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Michelle Gordet | Baking Résumé</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background-color: #faf3e8;
+      color: #39261d;
+      font: 1rem/1.65 system-ui, sans-serif;
+    }
+
+    main {
+      width: min(52rem, 100% - 2rem);
+      margin: 2rem auto;
+      overflow: hidden;
+      border: 1px solid #e7d7c6;
+      border-radius: 0.75rem;
+      background-color: #fffaf3;
+    }
+
+    header {
+      padding: clamp(1.5rem, 5vw, 3rem);
+      background-color: #803a26;
+      color: #fffaf3;
+    }
+
+    h1, h2, h3, p {
+      margin: 0;
+    }
+
+    h1, h2 {
+      font-family: Georgia, serif;
+      line-height: 1.15;
+    }
+
+    h1 {
+      font-size: clamp(2.3rem, 8vw, 4rem);
+    }
+
+    header p {
+      margin-top: 0.5rem;
+    }
+
+    .content {
+      padding: 0 clamp(1.25rem, 5vw, 3rem) 1.5rem;
+    }
+
+    section {
+      padding-block: 1.25rem;
+    }
+
+    section + section {
+      border-top: 1px solid #e7d7c6;
+    }
+
+    h2 {
+      margin-bottom: 0.65rem;
+      color: #803a26;
+    }
+
+    h3 {
+      font-size: 1.1rem;
+    }
+
+    .details {
+      color: #6d4434;
+    }
+
+    ul {
+      margin: 0.5rem 0 0;
+      padding-left: 1.25rem;
+    }
+
+    li + li {
+      margin-top: 0.35rem;
+    }
+
+    a {
+      color: #803a26;
+      text-underline-offset: 0.2em;
+    }
+
+    a:focus-visible {
+      outline: 2px solid #803a26;
+      outline-offset: 3px;
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <header>
+      <h1>Michelle Gordet</h1>
+      <p>Brigham Young University · Undergraduate Student</p>
+    </header>
+
+    <div class="content">
+      <section>
+        <h2>Profile</h2>
+        <p>
+          BYU student with an interest in baking and web design.
+          My class project combines both through a chocolate chip
+          cookie recipe website and a browser game.
+        </p>
+      </section>
+
+      <section>
+        <h2>Education</h2>
+        <h3>Brigham Young University</h3>
+        <p class="details">Undergraduate studies</p>
+      </section>
+
+      <section>
+        <h2>Sample Bakery Experience</h2>
+        <h3>Bakery Assistant · Golden Batch Cookie Co.</h3>
+        <p class="details">Fictional role created for this class project</p>
+        <ul>
+          <li>Weighed ingredients, mixed cookie dough, and portioned it for consistent batches.</li>
+          <li>Coordinated oven timing so trays could bake, cool, and be packed in order.</li>
+          <li>Boxed orders, labeled flavors, and helped customers choose cookie assortments.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Web Projects</h2>
+        <h3>Chocolate Chip Cookie Website</h3>
+        <p>
+          Created a recipe page with custom CSS, an ingredient list,
+          a baking tutorial, and a Tableau dashboard on chocolate bar ratings.
+        </p>
+
+        <h3>Cookie Clicker</h3>
+        <p>
+          Built a single-page JavaScript game where players click a cookie
+          to fill a 12-cookie tray and reset it to start a new batch.
+          <a href="webapp.html">Play Cookie Clicker</a>.
+        </p>
+      </section>
+
+      <section>
+        <h2>Skills Practiced</h2>
+        <ul>
+          <li>HTML page structure and custom CSS styling</li>
+          <li>JavaScript click events, counters, and progress bars</li>
+          <li>Recipe organization and clear step-by-step instructions</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

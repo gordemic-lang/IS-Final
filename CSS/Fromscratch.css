@@ -1,0 +1,157 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #faf3e8;
+  color: #39261d;
+  font-family: system-ui, sans-serif;
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.page-width {
+  width: min(100% - 2rem, 66rem);
+  margin-inline: auto;
+}
+
+.site-header {
+  background-color: #fffaf3;
+  border-bottom: 1px solid #e7d7c6;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  padding-block: 1rem;
+}
+
+a {
+  color: #803a26;
+  text-underline-offset: 0.2em;
+}
+
+a:focus-visible {
+  outline: 2px solid #803a26;
+  outline-offset: 4px;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  align-items: center;
+  gap: clamp(1.5rem, 5vw, 4rem);
+  padding-block: clamp(2rem, 6vw, 4rem);
+}
+
+.hero-copy p {
+  max-width: 32ch;
+  font-size: 1.15rem;
+}
+
+h1,
+h2 {
+  margin: 0;
+  font-family: Georgia, serif;
+  line-height: 1.08;
+}
+
+h1 {
+  font-size: clamp(2.75rem, 8vw, 6rem);
+  letter-spacing: -0.055em;
+}
+
+h2 {
+  font-size: clamp(1.85rem, 5vw, 3rem);
+}
+
+.button {
+  display: inline-block;
+  padding: 0.6rem 1rem;
+  border-radius: 0.4rem;
+  background-color: #803a26;
+  color: #fffaf3;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.button:hover {
+  background-color: #602918;
+}
+
+figure {
+  margin: 0;
+}
+
+figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.75rem;
+}
+
+figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+}
+
+.panel {
+  margin-bottom: 1.5rem;
+  padding: clamp(1.1rem, 4vw, 2.5rem);
+  border: 1px solid #e7d7c6;
+  border-radius: 0.75rem;
+  background-color: #fffaf3;
+  scroll-margin-top: 1rem;
+}
+
+.recipe-details {
+  color: #6d4434;
+  font-weight: 650;
+}
+
+.steps > li + li {
+  margin-top: 0.65rem;
+}
+
+.steps ul {
+  margin-block: 0.5rem;
+}
+
+.video-frame {
+  max-width: 48rem;
+  aspect-ratio: 16 / 9;
+  background-color: #39261d;
+}
+
+.video-frame iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.chart-frame {
+  overflow: auto;
+}
+
+tableau-viz {
+  display: block;
+  min-height: 760px;
+}
+
+footer {
+  padding-bottom: 2rem;
+}
+
+@media (max-width: 42rem) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+}
+
+.right-image{
+    display:block;
+    margin-left:auto;
+}
